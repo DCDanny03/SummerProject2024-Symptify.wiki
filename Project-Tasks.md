@@ -1,5 +1,6 @@
 # Planning
 | Task                           | Issue #      | Status      | Estimated Hour | Comments |
+|--------------------------------|--------------|-------------|----------------|----------|
 | Come up with Goals             | N/A          | Pending     | 1              |          |
 | Create Tasks Page              | N/A          | Pending     | 1              |          |
 
