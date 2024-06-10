@@ -1,4 +1,7 @@
 # Planning Phase
+| Task                           | Issue #      | Status      | Estimated Hour | Comments |
+|--------------------------------|--------------|-------------|----------------|----------|
+| Requirements                   | N/A          | Not Started | 10 Hours       |          |
 1. Come up with Requirements
  - Create Requirements Doc/Wiki
  - Figure out Due Dates for tasks
