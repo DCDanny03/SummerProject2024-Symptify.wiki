@@ -1,1 +1,1 @@
-# Table of Contents
+# Symptify Table of Contents
