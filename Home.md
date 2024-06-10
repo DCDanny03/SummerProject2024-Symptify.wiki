@@ -1,1 +1,1 @@
-# Table of Contents
+# Welcome to the Symptify Wiki
