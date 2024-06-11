@@ -1,8 +1,8 @@
 # Planning
 | Task                           | Issue #      | Status      | Estimated Hour | Comments |
 |--------------------------------|--------------|-------------|----------------|----------|
-| Come up with Goals             | N/A          | Pending     | 1              |          |
-| Create Tasks Page              | N/A          | Pending     | 1              |          |
+| Come up with Goals             | N/A          | Active      | 1              |          |
+| Create Tasks Page              | N/A          | Completed   | 1              |          |
 
 # Requirements
 | Task                           | Issue #      | Status      | Estimated Hour | Comments |
@@ -30,3 +30,12 @@
 |--------------------------------|--------------|-------------|----------------|----------|
 | Unit Testing                   | N/A          | Not Started | 8              |          |
 | System Testing                 | N/A          | Not Started | 8              |          |
+
+# Research
+| Task                           | Issue #      | Status      | Estimated Hour | Comments |
+|--------------------------------|--------------|-------------|----------------|----------|
+| Working with LLMs              | N/A          | Not Started | 8              |          |
+| Web Scraping                   | N/A          | Not Started | 8              |          |
+| How to Deploy                  | N/A          | Not Started | 8              |          |
+| Health Symptoms                | N/A          | Not Started | 8              |          |
+
