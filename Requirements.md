@@ -15,7 +15,14 @@
 7. The application advises the user to consult a healthcare professional for an accurate diagnosis and treatment.
 
 **Alternate Flow:**
-1. The user enters symptoms.
-2. The application processes the input but finds no matching diseases in the database.
-3. The application displays a message indicating that no matching diseases were found.
-4. The application advises the user to consult a healthcare professional for further evaluation.
+- **No Matching Diseases:**
+ 1. The user enters symptoms.
+ 2. The application processes the input but finds no matching diseases in the database.
+ 3. The application displays a message indicating that no matching diseases were found.
+ 4. The application advises the user to consult a healthcare professional for further evaluation.
+
+- **Invalid Input:**
+ 1. The user enters symptoms in an incorrect format.
+ 2. The application detects the invalid input.
+ 3. The application displays an error message prompting the user to enter symptoms in the correct format.
+ 4. The user re-enters symptoms in the correct format, and the application proceeds from step 4 of the main flow.
