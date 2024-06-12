@@ -1,7 +1,7 @@
 # Planning
 | Task                           | Issue #      | Status      | Estimated Hour | Comments |
 |--------------------------------|--------------|-------------|----------------|----------|
-| Come up with Goals             | N/A          | Active      | 1              |          |
+| Come up with Goals             | N/A          | Completed   | 1              |          |
 | Create Tasks Page              | N/A          | Completed   | 1              |          |
 
 # Requirements
