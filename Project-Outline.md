@@ -8,7 +8,7 @@
 | Task                           | Issue #      | Status      | Estimated Hours | Actual Hours | Comments |
 |--------------------------------|--------------|-------------|-----------------|--------------|----------|
 | Create Requirements Doc/Wiki   | N/A          | Active      | 4               |              |          |
-| System Test Plan               | N/A          | Cancelled   | 4               |              |          |
+| System Test Plan               | N/A          | Cancelled   | 4               |              | Maybe not necessary? |
 
 # Design
 | Task                           | Issue #      | Status      | Estimated Hours | Actual Hours | Comments |
