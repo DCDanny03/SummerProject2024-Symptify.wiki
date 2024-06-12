@@ -7,8 +7,8 @@
 # Requirements
 | Task                           | Issue #      | Status      | Estimated Hours | Actual Hours | Comments |
 |--------------------------------|--------------|-------------|-----------------|--------------|----------|
-| Create Requirements Doc/Wiki   | N/A          | Not Started | 4               |              |          |
-| System Test Plan               | N/A          | Not Started | 4               |              |          |
+| Create Requirements Doc/Wiki   | N/A          | Active      | 4               |              |          |
+| System Test Plan               | N/A          | Cancelled   | 4               |              |          |
 
 # Design
 | Task                           | Issue #      | Status      | Estimated Hours | Actual Hours | Comments |
